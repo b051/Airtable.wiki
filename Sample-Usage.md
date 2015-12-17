@@ -19,8 +19,8 @@ struct Document: AirtableData {
 	let pdf = Attachment("PDF")
 }
 ```
-model `Document` and `Expert` will automatically have `id` and `createdTime` value
-model with `Cache` protocol will automatically be cached to the CacheDirectory, expires after `expireAfter` seconds of writing
+* model `Document` and `Expert` will automatically have `id` and `createdTime` value
+* model with `Cache` protocol will automatically be cached to the CacheDirectory, expires after `expireAfter` seconds of writing
 
 ###Query, List and Get
 ```swift
