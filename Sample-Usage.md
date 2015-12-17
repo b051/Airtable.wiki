@@ -20,7 +20,7 @@ struct Document: AirtableData {
 }
 ```
 * model `Document` and `Expert` will automatically have `id` and `createdTime` value
-* model with `Cache` protocol will automatically be cached to the CacheDirectory, expires after `expireAfter` seconds of writing
+* model with `Cache` protocol will automatically be cached to the `.CachesDirectory`, expires after `expireAfter` seconds of writing
 
 ###Query, List and Get
 ```swift
